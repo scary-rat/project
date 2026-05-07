@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Variables */
+:root {
+    --font-primary: "Kanit", sans-serif;
+
+    --primary: #24abe0;
+    --secondary: #ffffff;
+    --ternary: #121212;
+    --ternary: #203e4c;
+
+    --gray: #f9f9f9;
+
+    --light: #ffffff;
+    --dark: #191919;
+
+    --button-shadow: 0px 0px 2px 0px #ba9ad3;
+
+    --shadow: 0px 4px 20px 0px #ccc7ff;
+
+    --primary-gradient: linear-gradient(
+        90deg,
+        rgba(36, 218, 224, 1) 0%,
+        rgba(36, 218, 224, 1) 31%,
+        rgba(77, 193, 232, 1) 66%,
+        rgba(36, 171, 224, 1) 100%
+    );
+}
